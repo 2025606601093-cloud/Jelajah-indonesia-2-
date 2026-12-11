@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Indonesia</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            background:
+                linear-gradient(rgba(5, 35, 29, .48),
+                                rgba(5, 35, 29, .58)),
+                url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=2000")
+                center/cover no-repeat;
+            color: white;
+        }
+
+        .top {
+            padding: 30px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .country {
+            font-size: 14px;
+            letter-spacing: 3px;
+            color: #f5c36a;
+        }
+
+        .welcome-screen {
+            min-height: calc(100vh - 90px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px 90px;
+        }
+
+        .content {
+            max-width: 750px;
+        }
+
+        .small-title {
+            color: #f6c46c;
+            letter-spacing: 5px;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(45px, 7vw, 85px);
+            line-height: 1.1;
+            margin-bottom: 25px;
+            text-shadow: 0 4px 20px rgba(0,0,0,.4);
+        }
+
+        .description {
+            font-size: 17px;
+            color: #f1f1f1;
+            letter-spacing: 1px;
+            margin-bottom: 40px;
+        }
+
+        .enter-button {
+            display: inline-block;
+            background: #edb34d;
+            color: #173d32;
+            text-decoration: none;
+            padding: 18px 42px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 17px;
+            transition: .3s;
+            box-shadow: 0 8px 25px rgba(0,0,0,.25);
+        }
+
+        .enter-button:hover {
+            background: white;
+            transform: translateY(-5px);
+        }
+
+        .bottom-text {
+            position: absolute;
+            bottom: 25px;
+            width: 100%;
+            text-align: center;
+            font-size: 12px;
+            letter-spacing: 3px;
+            color: #eee;
+        }
+
+        @media(max-width: 600px) {
+            .top {
+                padding: 25px 20px;
+            }
+
+            .logo {
+                font-size: 19px;
+            }
+
+            .country {
+                font-size: 10px;
+                letter-spacing: 1px;
+            }
+
+            .description {
+                line-height: 1.7;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="top">
+        <div class="logo">Jelajah Indonesia</div>
+        <div class="country">INDONESIA 🇮🇩</div>
+    </header>
+
+    <main class="welcome-screen">
+        <div class="content">
+            <div class="small-title">PESONA NUSANTARA</div>
+
+            <h1>Jelajah<br>Indonesia</h1>
+
+            <p class="description">
+                Discover the beauty of Indonesia.
+            </p>
+
+            <a href="index.html" class="enter-button">
+                Mulai Menjelajah &nbsp; →
+            </a>
+        </div>
+    </main>
+
+    <div class="bottom-text">
+        WONDERFUL INDONESIA
+    </div>
+
+</body>
+</html>
